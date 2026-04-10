@@ -1,4 +1,4 @@
-## Hi 👋, I'm Joy Makit;a
+## Hi 👋, I'm Joy Makitla
 
 
 🎓 Information Technology Student at Belgium Campus iTversity  
